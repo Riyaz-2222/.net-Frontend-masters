@@ -11,6 +11,12 @@ namespace MyFirstApp
             this.id = id;
             this.name = name;
         }
+
+        public Constructor(string name)
+        {
+            this.name = name;
+        }
+
         public void display()
         {
             Console.WriteLine("ID: " + id);
